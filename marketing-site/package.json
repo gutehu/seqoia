@@ -1,0 +1,9 @@
+{
+  "name": "seqoia-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Site marketing seqoiaergo.com (statique Vercel + API contact Resend)",
+  "dependencies": {
+    "resend": "^6.0.0"
+  }
+}
