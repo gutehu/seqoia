@@ -25,3 +25,7 @@ Aucune clé API dans le navigateur.
 4. Redeploy, tester le formulaire, révoquer l’ancienne clé Web3Forms.
 
 Prérequis DNS / messagerie : domaine vérifié Resend (DKIM) + MX Workspace pour `contact@` — voir la checklist Hostinger / Workspace du projet.
+
+## Page de confidentialité
+
+`confidentialite.html` est servie à l’adresse `/confidentialite` (`cleanUrls`). Dernière mise à jour : 23 décembre 2026.
