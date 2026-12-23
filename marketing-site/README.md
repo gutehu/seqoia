@@ -28,4 +28,4 @@ Prérequis DNS / messagerie : domaine vérifié Resend (DKIM) + MX Workspace pou
 
 ## Page de confidentialité
 
-`confidentialite.html` est prévue pour l’adresse `/confidentialite` (`cleanUrls`). C’est un brouillon : le nom légal et l’adresse postale restent à compléter. Ne pas fusionner ni déployer avant cette relecture.
+`confidentialite.html` est prévue pour l’adresse `/confidentialite` (`cleanUrls`). C’est un brouillon : le nom légal et l’adresse postale sont renseignés ; la date de publication reste à indiquer. Ne pas fusionner ni déployer avant cette relecture.
